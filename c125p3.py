@@ -1,0 +1,10 @@
+class abc():
+    def __init__(self,x=0,y=0):
+        self.x=x
+        self.y=y
+    def __str__(self):
+        return "(+{0},-{1})".format(self.x,self.y)
+ob=abc(231,367)
+print(ob)
+
+    
